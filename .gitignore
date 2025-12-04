@@ -1,0 +1,61 @@
+# --------------------------------
+# Dependências e Logs
+# --------------------------------
+/node_modules
+/npm-debug.log*
+/yarn-debug.log*
+/yarn-error.log*
+.npm
+.eslintcache
+.yarn/cache
+.yarn/unplugged
+.pnp.*
+
+# --------------------------------
+# Expo / React Native
+# --------------------------------
+
+# Diretório de cache do Expo e metadados de execução
+/.expo/
+/.idea/
+.vscode/
+
+# Build e Bundles
+/android/build
+/ios/build
+/web-build/
+/dist/
+
+# Arquivos temporários e cache
+*.log
+*.jks
+*.p12
+*.key
+*.orig
+
+# Cache do Metro/Haste/React Native
+/metro-cache/
+
+# Cache do Babel
+/.babel/cache/
+/cache/
+/build/
+
+# --------------------------------
+# Expo Web Cache (Se você estiver usando web)
+# --------------------------------
+/web/
+!/web/index.html
+
+# --------------------------------
+# Firebase e Configurações de Ambiente (SEMPRE IGNORAR!)
+# --------------------------------
+
+# Se você armazena chaves de API/segredos em um arquivo .env, .env.local, etc.
+# É crucial garantir que suas credenciais do Firebase não sejam expostas.
+.env
+.env.local
+.env.development
+.env.production
+.config.js
+config.ts
